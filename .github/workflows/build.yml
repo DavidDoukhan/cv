@@ -16,12 +16,12 @@ jobs:
       - name: cven
         uses: dante-ev/latex-action@latest
         with:
-          root_file: ${{ env.FILEEN }}
+          root_file: ${{ env.FILEEN }}.tex
           working_directory: ${{ env.DIR }}
       - name: cvfr
         uses: dante-ev/latex-action@latest
         with:
-          root_file: ${{ env.FILEFR }}
+          root_file: ${{ env.FILEFR }}.tex
           working_directory: ${{ env.DIR }}
       - name: move
         run: mkdir -p github_artifacts && mv ${{ env.DIR }}/${{ env.FILEEN }}.pdf ${{ env.DIR }}/${{ env.FILEFR }}.pdf ./github_artifacts/
